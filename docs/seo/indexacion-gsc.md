@@ -6,31 +6,27 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 85 de 100 URLs del sitemap indexadas · 15 sin indexar (13 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 94 de 100 URLs del sitemap indexadas · 6 sin indexar (5 rastreada sin indexar · 1 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 10 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 8 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-03).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))
+## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))  📨 ENVIADA 30/11/2026
 
 - [ ] https://www.clinicahispanacruz.com/en/blog/bienvenidos-clinica-hispana-cruz  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
 - [ ] https://www.clinicahispanacruz.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
-
-## Tanda 100 — cambios del 2026-11-21 (limpieza §9)
-
 - [ ] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21
+- [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-21
+- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-21
 
 ## Tanda 101 — cambios del 2026-11-21 (limpieza §9)
 
-- [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-11-21
@@ -63,35 +59,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
 
-## Tanda 113 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
-
-- [x] https://www.clinicahispanacruz.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz.com/  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-11-27
-- [x] https://www.clinicahispanacruz.com/services/alergias  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/alergias  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/cirugias-menores  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/cirugias-menores  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-11-21
-
 ## Tanda 114
 
-- [ ] https://www.clinicahispanacruz.com/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-11-16 · indexada · 203 impr.
-- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-10-08 · rastreada 2026-10-03 · indexada · 52 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 78 impr.
-- [ ] https://www.clinicahispanacruz.com/en/promociones  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 53 impr.
+- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-10-08 · rastreada 2026-10-03 · rastreada sin indexar · 48 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 72 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 51 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-10-08 · rastreada 2026-07-11 · rastreada sin indexar · 12 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-10-08 · rastreada 2026-07-11 · rastreada sin indexar · 11 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-10-08 · rastreada 2026-07-11 · rastreada sin indexar · 9 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-alcohol-drogas  — cambiada 2026-10-08 · rastreada 2026-07-11 · rastreada sin indexar · 4 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/suturas-heridas  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 3 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/suturas-heridas  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 2 impr.
 - [ ] https://www.clinicahispanacruz.com/en/blog  — cambiada 2026-10-08 · rastreada 2026-10-02 · indexada · 1 impr.
-
-## Tanda 115
-
-- [ ] https://www.clinicahispanacruz.com/en/services/salud-hombre  — cambiada 2026-10-23 · rastreada 2026-07-11 · rastreada sin indexar · pedida 2026-10-26 · 7 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/examen-alcohol-drogas  — cambiada 2026-10-08 · rastreada 2026-07-11 · rastreada sin indexar · 1 impr.
 
 ## Historial (tandas pedidas)
 
@@ -312,3 +289,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-21
 - [x] https://www.clinicahispanacruz.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-21
 - [x] https://www.clinicahispanacruz.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-21
+
+## Tanda 113 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicahispanacruz.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz.com/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz.com/  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-11-27
+- [x] https://www.clinicahispanacruz.com/services/alergias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/alergias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/cirugias-menores  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/cirugias-menores  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-11-21

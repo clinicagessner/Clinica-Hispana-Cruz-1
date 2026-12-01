@@ -79,5 +79,12 @@ export const POST_SERVICES: Record<string, string[]> = {
 };
 
 export function getPostsForService(serviceSlug: string, locale: string = "es"): BlogPost[] {
-  return getBlogPosts(locale).filter((post) => POST_SERVICES[post.slug]?.includes(serviceSlug));
+  // Los posts del mapa usan su lista curada; los que aún no están en él (los
+  // semanales nuevos) entran si enlazan a /services/<slug> en el cuerpo, para que
+  // ningún post nuevo se quede sin enlace desde un servicio.
+  const link = new RegExp(`/services/${serviceSlug}(?![\\w-])`);
+  return getBlogPosts(locale).filter((post) => {
+    const mapped = POST_SERVICES[post.slug];
+    return mapped ? mapped.includes(serviceSlug) : link.test(post.content);
+  });
 }

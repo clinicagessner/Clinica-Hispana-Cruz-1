@@ -6,13 +6,13 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 94 de 100 URLs del sitemap indexadas · 6 sin indexar (5 rastreada sin indexar · 1 descubierta sin indexar).
+**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 8 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))  📨 ENVIADA 30/11/2026
+## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))  📨 ENVIADA 01/12/2026
 
 - [ ] https://www.clinicahispanacruz.com/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
 - [ ] https://www.clinicahispanacruz.com/en/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
@@ -64,7 +64,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
 
-## Tanda 114
+## Tanda 116
 
 - [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-10-08 · rastreada 2026-10-03 · rastreada sin indexar · 48 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 72 impr.

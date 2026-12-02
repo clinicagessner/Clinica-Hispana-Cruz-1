@@ -45,6 +45,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   tiktok: "https://www.tiktok.com/@clinica.hispana.c",
   pinterest: "https://www.pinterest.com/clinicahispanacruz/",
   nextdoor: "https://nextdoor.com/page/clinica-hispana-cruz-houston-tx/",
+  x: "https://x.com/ClinicaHispCruz",
 };
 
 // Google Reviews fallback (la Places API New provee los datos en vivo).

@@ -96,6 +96,7 @@ Actualizado: ${formatDate(generatedAt.toISOString())}
 - [Yelp](${SOCIAL_LINKS.yelp})
 - [Pinterest](${SOCIAL_LINKS.pinterest})
 - [Nextdoor](${SOCIAL_LINKS.nextdoor})
+- [X](${SOCIAL_LINKS.x})
 
 ## Otras clínicas del grupo Cruz en Houston
 

@@ -111,6 +111,7 @@ export interface SocialLinks {
   google?: string;
   yelp?: string;
   pinterest?: string;
+  nextdoor?: string;
 }
 
 export interface SiteConfig {

@@ -110,6 +110,7 @@ export async function JsonLdMedicalClinic() {
           SOCIAL_LINKS.tiktok,
           SOCIAL_LINKS.yelp,
           SOCIAL_LINKS.pinterest,
+          SOCIAL_LINKS.nextdoor,
         ].filter(Boolean),
         // Áreas de servicio de la ficha de Google (Houston y North Houston).
         areaServed: [

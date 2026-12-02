@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getTranslations, getLocale } from "next-intl/server";
-import { PhoneIcon, MapPinIcon, ClockIcon, InstagramLogoIcon, YoutubeLogoIcon, FacebookLogoIcon, XLogoIcon, LinkedinLogoIcon, GoogleLogoIcon, TiktokLogoIcon, PinterestLogoIcon } from "@phosphor-icons/react/dist/ssr";
+import { PhoneIcon, MapPinIcon, ClockIcon, InstagramLogoIcon, YoutubeLogoIcon, FacebookLogoIcon, XLogoIcon, LinkedinLogoIcon, GoogleLogoIcon, TiktokLogoIcon, PinterestLogoIcon, HouseIcon } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import { SITE_CONFIG, CONTACT_INFO, SOCIAL_LINKS, NAV_ITEMS, GOOGLE_REVIEWS_DATA, SERVICES } from "@/lib/constants";
 import { getLocalizedService } from "@/lib/utils";
@@ -263,6 +263,18 @@ export async function Footer({ phoneOverride }: FooterProps = {}) {
                   aria-label="Pinterest"
                 >
                   <PinterestLogoIcon className="size-5" weight="fill" />
+                </a>
+              )}
+              {/* Nextdoor usa la casa (decisión de Randy, 23-nov). */}
+              {SOCIAL_LINKS.nextdoor && (
+                <a
+                  href={SOCIAL_LINKS.nextdoor}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="size-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-red-primary transition-colors"
+                  aria-label="Nextdoor"
+                >
+                  <HouseIcon className="size-5" weight="fill" />
                 </a>
               )}
             </div>

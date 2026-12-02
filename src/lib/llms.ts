@@ -95,6 +95,7 @@ Actualizado: ${formatDate(generatedAt.toISOString())}
 - [TikTok](https://www.tiktok.com/@clinica.hispana.c)
 - [Yelp](${SOCIAL_LINKS.yelp})
 - [Pinterest](${SOCIAL_LINKS.pinterest})
+- [Nextdoor](${SOCIAL_LINKS.nextdoor})
 
 ## Otras clínicas del grupo Cruz en Houston
 

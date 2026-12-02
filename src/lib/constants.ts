@@ -43,6 +43,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   google: "https://g.page/r/CZYbFeYuKrAJEBM",
   yelp: "https://www.yelp.com/biz/clinica-hispana-cruz-houston",
   tiktok: "https://www.tiktok.com/@clinica.hispana.c",
+  pinterest: "https://www.pinterest.com/clinicahispanacruz/",
 };
 
 // Google Reviews fallback (la Places API New provee los datos en vivo).

@@ -110,6 +110,7 @@ export interface SocialLinks {
   tiktok?: string;
   google?: string;
   yelp?: string;
+  pinterest?: string;
 }
 
 export interface SiteConfig {

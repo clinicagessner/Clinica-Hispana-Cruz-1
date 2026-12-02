@@ -120,6 +120,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         "max-snippet": -1,
       },
     },
+    // Reclamo del sitio en Pinterest (no quitar).
+    other: {
+      "p:domain_verify": "f1caebcdc1f510059f783d074f6e75e6",
+    },
     // TODO(randy): agregar los tokens de Google Search Console de Clínica Hispana Cruz
     // verification: {
     //   google: [],

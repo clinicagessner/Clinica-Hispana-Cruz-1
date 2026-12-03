@@ -64,18 +64,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-01
 
-## Tanda 119 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026
+## Tanda 119 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispanacruz.com  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz.com/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinicahispanacruz.com/en/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinicahispanacruz.com/en/blog/bienvenidos-clinica-hispana-cruz  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
-- [ ] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/bienvenidos-clinica-hispana-cruz  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-11-21
 
 ## Tanda 120
 

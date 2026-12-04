@@ -6,19 +6,17 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
+**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 94 de 102 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
+3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))
+## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))  📨 ENVIADA 04/12/2026
 
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21
-
-## Tanda 101 — cambios del 2026-11-21 (limpieza §9)
-
 - [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-11-21
@@ -63,19 +61,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-01
-
-## Tanda 119 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
-
-- [x] https://www.clinicahispanacruz.com  — cambiada 2026-12-01
-- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-01
-- [x] https://www.clinicahispanacruz.com/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
-- [x] https://www.clinicahispanacruz.com/en/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
-- [x] https://www.clinicahispanacruz.com/en/blog/bienvenidos-clinica-hispana-cruz  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
-- [x] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-11-21
 
 ## Tanda 120
 
@@ -316,3 +301,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz.com/services/cirugias-menores  — cambiada 2026-11-21
 - [x] https://www.clinicahispanacruz.com/en/services/cirugias-menores  — cambiada 2026-11-21
 - [x] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-11-21
+
+## Tanda 119 — cambios del 2026-12-01 (Nextdoor en el pie, 01/12 por la noche)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
+
+- [x] https://www.clinicahispanacruz.com  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/tamales-pan-dulce-ponche-azucar-fiestas  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/bienvenidos-clinica-hispana-cruz  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-18
+- [x] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-11-21

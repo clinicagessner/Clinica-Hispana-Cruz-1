@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))  📨 ENVIADA 04/12/2026
+## Tanda 92 — cambios del 2026-11-18 (análisis diario: firma del equipo médico en posts (2/2))  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/services/examenes-sangre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/examenes-sangre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/services/infecciones-urinarias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/examenes-sangre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/examenes-sangre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/infecciones-urinarias  — cambiada 2026-11-21
 
 ## Tanda 102 — cambios del 2026-11-21 (limpieza §9)
 

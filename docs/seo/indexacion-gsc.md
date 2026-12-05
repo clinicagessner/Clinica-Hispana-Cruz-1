@@ -13,7 +13,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 102 — cambios del 2026-11-21 (limpieza §9)
+## Tanda 102 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/services/prueba-embarazo  — cambiada 2026-11-21

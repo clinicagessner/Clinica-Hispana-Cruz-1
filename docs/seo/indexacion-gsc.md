@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 103 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 07/12/2026
 
+- [ ] https://www.clinicahispanacruz.com/blog/suero-vitaminado-que-lleva-preparar-casa  — cambiada 2026-12-07 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacruz.com/en/blog/suero-vitaminado-que-lleva-preparar-casa  — cambiada 2026-12-07 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispanacruz.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
-- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
-- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 
 ## Tanda 117 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
 
@@ -32,6 +32,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-01
+
+## Tanda 121 — cambios del 2026-12-07 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-07
+- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-07
 
 ## Tanda 120
 

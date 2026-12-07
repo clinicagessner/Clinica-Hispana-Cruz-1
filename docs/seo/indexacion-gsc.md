@@ -6,27 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-06; URL Inspection API, datos ANTIGUOS del 2026-12-05: antiguos (2026-12-05): --sin-fetch):** 96 de 102 URLs del sitemap indexadas · 6 sin indexar (5 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 96 de 102 URLs del sitemap indexadas · 6 sin indexar (5 rastreada sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 102 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
-
-- [x] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/prueba-embarazo  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/prueba-strep  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/prueba-strep  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/tiroides  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/tiroides  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/ultrasonido  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/ultrasonido  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacruz.com/en/services/electrocardiograma  — cambiada 2026-11-21
-
-## Tanda 103 — cambios del 2026-11-21 (limpieza §9)
+## Tanda 103 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 07/12/2026
 
 - [ ] https://www.clinicahispanacruz.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
@@ -35,15 +22,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/blog/salud-hombre-houston-chequeos-prevencion  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacruz.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
-
-## Tanda 115 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
-
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
+- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 
 ## Tanda 117 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
 
-- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-12-01
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-01
@@ -51,10 +35,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 120
 
-- [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 16 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 12 impr.
-- [ ] https://www.clinicahispanacruz.com/en/blog  — cambiada 2026-10-08 · rastreada 2026-10-02 · indexada · 0 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/suturas-heridas  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 0 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 65 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 46 impr.
+- [ ] https://www.clinicahispanacruz.com/en/blog  — cambiada 2026-10-08 · rastreada 2026-10-02 · indexada · 1 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/suturas-heridas  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 1 impr.
 
 ## Historial (tandas pedidas)
 
@@ -275,6 +259,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 ## Tanda 96 — cambios del 2026-11-21 (error de GSC al pedir el 20/11)  ✅ PEDIDA 20/11/2026
 
 - [x] https://www.clinicahispanacruz.com/  — cambiada 2026-11-21
+
+## Tanda 102 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
+
+- [x] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/prueba-embarazo  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/prueba-strep  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/prueba-strep  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/tiroides  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/tiroides  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/ultrasonido  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/ultrasonido  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/services/electrocardiograma  — cambiada 2026-11-21
 
 ## Tanda 110 — cambios del 2026-11-25 (error de GSC el 24/11, repetir)  📨 ENVIADA 26/11/2026  ✅ PEDIDA 26/11/2026
 

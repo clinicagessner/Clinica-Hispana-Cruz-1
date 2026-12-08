@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 103 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 08/12/2026
+## Tanda 103 — cambios del 2026-11-21 (limpieza §9)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/blog/suero-vitaminado-que-lleva-preparar-casa  — cambiada 2026-12-07 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz.com/en/blog/suero-vitaminado-que-lleva-preparar-casa  — cambiada 2026-12-07 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacruz.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/blog/salud-hombre-houston-chequeos-prevencion  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/blog/salud-hombre-houston-chequeos-prevencion  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
+- [x] https://www.clinicahispanacruz.com/blog/suero-vitaminado-que-lleva-preparar-casa  — cambiada 2026-12-07 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/suero-vitaminado-que-lleva-preparar-casa  — cambiada 2026-12-07 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/blog/salud-hombre-houston-chequeos-prevencion  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/blog/salud-hombre-houston-chequeos-prevencion  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/en/blog/vitamina-b12-beneficios-inyecciones-houston  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-11-30
 
 ## Tanda 117 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)
 

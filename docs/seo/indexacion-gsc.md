@@ -13,14 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 117 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 09/12/2026
+## Tanda 117 — cambios del 2026-12-01 (GSC: rastreadas/descubiertas sin indexar)  📨 ENVIADA 09/12/2026  ✅ PEDIDA 09/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-01
-- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-07
-- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-07
+- [x] https://www.clinicahispanacruz.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-01
+- [x] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-07
+- [x] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-07
 
 ## Tanda 122
 

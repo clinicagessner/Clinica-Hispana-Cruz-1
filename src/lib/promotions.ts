@@ -9,6 +9,8 @@ export interface LocalizedPromotion {
   image: string;
   alt: string;
   highlighted: boolean;
+  /** Botón de WhatsApp del diálogo (null si la promo no lo lleva). */
+  whatsapp: { url: string; label: string } | null;
 }
 
 /**
@@ -30,6 +32,12 @@ export function getLocalizedPromotions(locale: string): LocalizedPromotion[] {
       image: p.image,
       alt: en ? p.altEn : p.alt,
       highlighted: p.highlighted ?? false,
+      whatsapp: p.whatsapp
+        ? {
+            url: `https://wa.me/${p.whatsapp.number}?text=${encodeURIComponent(p.whatsapp.text)}`,
+            label: en ? p.whatsapp.labelEn : p.whatsapp.label,
+          }
+        : null,
     }));
 }
 

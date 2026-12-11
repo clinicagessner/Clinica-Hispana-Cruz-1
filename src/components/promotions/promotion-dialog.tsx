@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import * as Dialog from "@radix-ui/react-dialog";
-import { PhoneIcon, MapPinIcon, ChatCircleTextIcon, CheckCircleIcon, XIcon } from "@phosphor-icons/react/dist/ssr";
+import { PhoneIcon, MapPinIcon, ChatCircleTextIcon, CheckCircleIcon, XIcon, WhatsappLogoIcon } from "@phosphor-icons/react/dist/ssr";
 import { Button } from "@/components/ui/button";
 import type {
   LocalizedPromotion,
@@ -104,6 +104,19 @@ export function PromotionDialog({
 
                 {/* 3 contextual CTAs */}
                 <div className="mt-2 flex flex-col gap-3">
+                  {promo.whatsapp && (
+                    <Button asChild size="lg" className="gap-2 bg-[#1A7F45] text-white hover:bg-[#156B3A]">
+                      <a
+                        href={promo.whatsapp.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                      >
+                        <WhatsappLogoIcon className="size-5" weight="fill" />
+                        {promo.whatsapp.label}
+                      </a>
+                    </Button>
+                  )}
                   <Button asChild size="lg" className="gap-2">
                     <a
                       href={`tel:${contact.phone}`}

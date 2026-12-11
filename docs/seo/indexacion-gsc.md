@@ -13,16 +13,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 123 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
+## Tanda 123 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz.com/en/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-09-14 · indexada · pedida 2026-12-04 · 35 impr.
-- [ ] https://www.clinicahispanacruz.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-26 · indexada · pedida 2026-11-19 · 33 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-08-02 · indexada · pedida 2026-11-19 · 51 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-07-11 · indexada · pedida 2026-12-04 · 12 impr.
+- [x] https://www.clinicahispanacruz.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-09-14 · indexada · pedida 2026-12-04 · 35 impr.
+- [x] https://www.clinicahispanacruz.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-26 · indexada · pedida 2026-11-19 · 33 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-08-02 · indexada · pedida 2026-11-19 · 51 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-07-11 · indexada · pedida 2026-12-04 · 12 impr.
 
 ## Tanda 124
 

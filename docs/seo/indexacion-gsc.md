@@ -13,12 +13,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 7 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 123 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 123 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.clinicahispanacruz.com/  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacruz.com/en/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-09-14 · indexada · pedida 2026-12-04 · 35 impr.
+- [ ] https://www.clinicahispanacruz.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-26 · indexada · pedida 2026-11-19 · 33 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-08-02 · indexada · pedida 2026-11-19 · 51 impr.
+- [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-07-11 · indexada · pedida 2026-12-04 · 12 impr.
 
 ## Tanda 124
 
@@ -26,8 +30,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/services/anticonceptivos  — cambiada 2026-11-18 · rastreada 2026-09-26 · indexada · 128 impr.
 - [ ] https://www.clinicahispanacruz.com/blog  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 39 impr.
 - [ ] https://www.clinicahispanacruz.com/services/suturas-heridas  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 38 impr.
-- [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-09-14 · indexada · pedida 2026-12-04 · 35 impr.
-- [ ] https://www.clinicahispanacruz.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-26 · indexada · pedida 2026-11-19 · 33 impr.
 - [ ] https://www.clinicahispanacruz.com/services/examen-alcohol-drogas  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 24 impr.
 - [ ] https://www.clinicahispanacruz.com/services/vacunas  — cambiada 2026-10-08 · rastreada 2026-07-11 · indexada · 20 impr.
 - [ ] https://www.clinicahispanacruz.com/en/blog  — cambiada 2026-10-08 · rastreada 2026-08-03 · indexada · 229 impr.
@@ -35,10 +37,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 125
 
-- [ ] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-08-02 · indexada · pedida 2026-11-19 · 51 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 45 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/vacunas  — cambiada 2026-10-08 · rastreada 2026-07-11 · indexada · 41 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-07-11 · indexada · pedida 2026-12-04 · 12 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/prueba-tuberculosis  — cambiada 2026-10-08 · rastreada 2026-07-11 · indexada · 8 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/suturas-heridas  — cambiada 2026-10-08 · rastreada 2026-09-20 · indexada · 3 impr.
 - [ ] https://www.clinicahispanacruz.com/blog/bulto-dolor-testiculos-autoexamen-cuando-revisarse  — cambiada 2026-11-23 · sin datos de inspección · pedida 2026-11-24 · 0 impr.

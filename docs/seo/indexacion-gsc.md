@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
+## Tanda 125 — cambios del 2026-12-14 (post del blog semanal)  📨 ENVIADA 14/12/2026
+
+- [ ] https://www.clinicahispanacruz.com/blog/dolor-despues-comer-grasoso-fiestas-vesicula  — cambiada 2026-12-14
+- [ ] https://www.clinicahispanacruz.com/en/blog/dolor-despues-comer-grasoso-fiestas-vesicula  — cambiada 2026-12-14
+
 ## Tanda 124
 
 - [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 59 impr.

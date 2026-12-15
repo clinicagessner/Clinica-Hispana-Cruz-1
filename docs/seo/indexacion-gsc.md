@@ -6,19 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-14; URL Inspection API, datos de hoy 2026-12-14):** 98 de 104 URLs del sitemap indexadas · 6 sin indexar (5 rastreada sin indexar · 1 descubierta sin indexar).
+**Estado (actualizado 2026-12-15; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 98 de 106 URLs del sitemap indexadas · 8 sin indexar (5 rastreada sin indexar · 2 sin datos · 1 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+8 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 125 — cambios del 2026-12-14 (post del blog semanal)  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
-
-- [x] https://www.clinicahispanacruz.com/blog/dolor-despues-comer-grasoso-fiestas-vesicula  — cambiada 2026-12-14
-- [x] https://www.clinicahispanacruz.com/en/blog/dolor-despues-comer-grasoso-fiestas-vesicula  — cambiada 2026-12-14
-
-## Tanda 124
+## Tanda 126
 
 - [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 59 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-10-08 · rastreada 2026-09-14 · indexada · 39 impr.
@@ -329,3 +324,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz.com/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-26 · indexada · pedida 2026-11-19 · 33 impr.
 - [x] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-10 · rastreada 2026-08-02 · indexada · pedida 2026-11-19 · 51 impr.
 - [x] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-10 · rastreada 2026-07-11 · indexada · pedida 2026-12-04 · 12 impr.
+
+## Tanda 125 — cambios del 2026-12-14 (post del blog semanal)  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
+
+- [x] https://www.clinicahispanacruz.com/blog/dolor-despues-comer-grasoso-fiestas-vesicula  — cambiada 2026-12-14
+- [x] https://www.clinicahispanacruz.com/en/blog/dolor-despues-comer-grasoso-fiestas-vesicula  — cambiada 2026-12-14

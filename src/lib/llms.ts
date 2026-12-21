@@ -9,12 +9,21 @@ import { getBlogPosts } from "@/lib/blog";
 import { getServiceFAQs } from "@/lib/service-faqs";
 import es from "@/messages/es.json";
 import type { Service } from "@/types";
+import { I693_PAUSADO, I693_SERVICE_SLUGS, I693_POST_SLUGS, I693_AVISO } from "@/lib/pausas";
 
 // Los archivos llms.txt / llms-full.txt se generan desde los mismos datos que
 // alimentan el sitio, así nunca quedan desfasados respecto a servicios,
 // promociones o artículos. Idioma principal: español (con enlaces a /en).
 
 const BASE = SITE_CONFIG.baseUrl;
+
+// Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual.
+const PAUSA_ES = I693_PAUSADO ? " (Temporalmente pausado hasta nuevo aviso.)" : "";
+const pausaServicio = (slug: string) => (I693_SERVICE_SLUGS.includes(slug) ? PAUSA_ES : "");
+const pausaPost = (slug: string) => (I693_POST_SLUGS.includes(slug) ? PAUSA_ES : "");
+const avisoI693 = I693_PAUSADO
+  ? `\n## Aviso\n\nAviso: ${I693_AVISO.es.text} Los demás servicios siguen con normalidad.\n`
+  : "";
 
 const CATEGORY_ORDER: Service["category"][] = [
   "medicina-general",
@@ -66,7 +75,7 @@ function header({ reviews, rating, generatedAt }: LlmsOptions) {
   return `# ${SITE_CONFIG.name} - Houston, TX
 
 > ${es.location.about}
-
+${avisoI693}
 Sitio en español: [${BASE}/](${BASE}/) · Sitio en inglés: [${BASE}/en](${BASE}/en)
 Actualizado: ${formatDate(generatedAt.toISOString())}
 
@@ -116,7 +125,7 @@ export function buildLlmsTxt(options: LlmsOptions) {
         g.services
           .map(
             (s) =>
-              `- [${s.title}](${BASE}/services/${s.slug}) ([${s.titleEn ?? s.title}](${BASE}/en/services/${s.slug})): ${s.description}`
+              `- [${s.title}](${BASE}/services/${s.slug}) ([${s.titleEn ?? s.title}](${BASE}/en/services/${s.slug})): ${s.description}${pausaServicio(s.slug)}`
           )
           .join("\n")
     )
@@ -129,7 +138,7 @@ export function buildLlmsTxt(options: LlmsOptions) {
   const blog = posts
     .map(
       (p) =>
-        `- [${p.title}](${BASE}/blog/${p.slug}) (${formatDate(p.date)}): ${p.description}`
+        `- [${p.title}](${BASE}/blog/${p.slug}) (${formatDate(p.date)}): ${p.description}${pausaPost(p.slug)}`
     )
     .join("\n");
 
@@ -182,7 +191,7 @@ export function buildLlmsFullTxt(options: LlmsOptions) {
 
 URL: [${BASE}/services/${s.slug}](${BASE}/services/${s.slug})
 English: [${s.titleEn ?? s.title}](${BASE}/en/services/${s.slug})
-
+${pausaServicio(s.slug) ? `\nAviso: ${I693_AVISO.es.text}\n` : ""}
 ${s.description}
 
 ${s.longDescription}
@@ -215,7 +224,7 @@ ${s.features.map((f) => `- ${f}`).join("\n")}${faqText}`;
       (p) =>
         `- [${p.title}](${BASE}/blog/${p.slug})\n  Publicado: ${formatDate(p.date)}${
           p.dateModified ? ` · Actualizado: ${formatDate(p.dateModified)}` : ""
-        }\n  ${p.description}`
+        }\n  ${p.description}${pausaPost(p.slug)}`
     )
     .join("\n");
 

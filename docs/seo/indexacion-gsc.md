@@ -13,6 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-23).
 <!-- /tandas:auto -->
 
+## Tanda 127 — cambios del 2026-12-21 (post del blog semanal)  📨 ENVIADA 21/12/2026
+
+- [ ] https://www.clinicahispanacruz.com/blog/quemaduras-cohetes-ano-nuevo-manos-que-hacer  — cambiada 2026-12-21
+- [ ] https://www.clinicahispanacruz.com/en/blog/quemaduras-cohetes-ano-nuevo-manos-que-hacer  — cambiada 2026-12-21
+
 ## Tanda 126
 
 - [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 20 impr.

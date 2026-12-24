@@ -13,6 +13,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-28).
 <!-- /tandas:auto -->
 
+## Tanda 129 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-25
+
 ## Tanda 128
 
 - [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-10-08 · rastreada 2026-09-11 · indexada · 20 impr.

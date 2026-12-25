@@ -45,7 +45,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanacruz.com/en/promociones  — cambiada 2026-12-25
 
-## Tanda 141
+## Tanda 149
 
 - [ ] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-12-06 · 281 impr.
 - [ ] https://www.clinicahispanacruz.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-09-26 · indexada · 128 impr.
@@ -58,7 +58,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · pedida 2026-12-06 · 37 impr.
 - [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-12-11 · 35 impr.
 
-## Tanda 142
+## Tanda 150
 
 - [ ] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-11-28 · 33 impr.
 - [ ] https://www.clinicahispanacruz.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-09-26 · indexada · pedida 2026-12-11 · 33 impr.
@@ -71,7 +71,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-12-04 · 3 impr.
 - [ ] https://www.clinicahispanacruz.com/en/blog  — cambiada 2026-10-08 · rastreada 2026-08-03 · indexada · 229 impr.
 
-## Tanda 143
+## Tanda 151
 
 - [ ] https://www.clinicahispanacruz.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-09-27 · indexada · pedida 2026-12-06 · 88 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-11-28 · 54 impr.
@@ -84,7 +84,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-11-28 · 19 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-11 · indexada · pedida 2026-12-03 · 12 impr.
 
-## Tanda 144
+## Tanda 152
 
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-07-11 · indexada · pedida 2026-12-11 · 12 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-07-11 · indexada · pedida 2026-12-09 · 12 impr.
@@ -97,7 +97,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-11 · indexada · pedida 2026-12-09 · 5 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-04 · 5 impr.
 
-## Tanda 145
+## Tanda 153
 
 - [ ] https://www.clinicahispanacruz.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-12-06 · 5 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-07-11 · indexada · pedida 2026-11-24 · 3 impr.
@@ -110,7 +110,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/blog/dolor-de-oido-ninos-otitis-cuando-consultar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-02 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/blog/dolor-presion-pecho-cuando-llamar-911  — cambiada 2026-10-26 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
 
-## Tanda 146
+## Tanda 154
 
 - [ ] https://www.clinicahispanacruz.com/blog/granos-manchas-comezon-problemas-piel-clinica  — cambiada 2026-11-09 · sin datos de inspección · pedida 2026-11-09 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/blog/papanicolaou-que-detecta-cada-cuanto-como-prepararse  — cambiada 2026-11-16 · sin datos de inspección · pedida 2026-11-16 · 0 impr.
@@ -123,7 +123,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/blog/bulto-dolor-testiculos-autoexamen-cuando-revisarse  — cambiada 2026-11-23 · sin datos de inspección · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/blog/chorro-debil-orinar-de-noche-prostata-hombres  — cambiada 2026-11-18 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
 
-## Tanda 147
+## Tanda 155
 
 - [ ] https://www.clinicahispanacruz.com/en/blog/dolor-de-oido-ninos-otitis-cuando-consultar  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-02 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/blog/dolor-presion-pecho-cuando-llamar-911  — cambiada 2026-10-26 · sin datos de inspección · pedida 2026-10-26 · 0 impr.

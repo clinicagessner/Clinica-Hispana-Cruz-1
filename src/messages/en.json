@@ -54,7 +54,7 @@
     "included": "Included in this service",
     "backToServices": "Back to Services",
     "readyToSchedule": "Ready to schedule your appointment?",
-    "callOrVisit": "Call us now or visit us — no appointment needed",
+    "callOrVisit": "Call Clínica Hispana Cruz or visit us — no appointment needed",
     "relatedServices": "Related Services",
     "faqTitle": "Frequently Asked Questions",
     "categoryMedicinaGeneral": "General medicine",
@@ -66,7 +66,7 @@
   },
   "testimonials": {
     "title": "Patient Reviews in Houston",
-    "subtitle": "Real testimonials from Google Reviews of our hispanic clinic",
+    "subtitle": "Real Google Reviews testimonials for Clínica Hispana Cruz",
     "leaveReview": "Leave a Review",
     "verifiedReview": "Verified Google review",
     "rating": "rating",
@@ -98,7 +98,7 @@
       "hoursWeekday": "Monday - Friday: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Saturday & Sunday: 9:00 AM - 9:00 PM",
       "email": "Email",
-      "footerNote": "We are located in the heart of Houston, with easy access and free parking."
+      "footerNote": "Find us on Airline Dr, Houston, with easy access and free parking."
     }
   },
   "faq": {
@@ -147,7 +147,7 @@
     "call": "Call"
   },
   "footer": {
-    "tagline": "Your Hispanic clinic in Houston, TX: your health is our priority",
+    "tagline": "Clínica Hispana Cruz: your health is our priority",
     "quickLinks": "Quick Links",
     "contactInfo": "Contact Information",
     "followUs": "Follow Us",
@@ -240,13 +240,13 @@
     "reviewedBy": "Reviewed by the Clínica Hispana Cruz medical team",
     "relatedPosts": "Related Articles",
     "ctaTitle": "Need medical attention?",
-    "ctaDescription": "We're here to help. Call now to schedule your appointment or visit our clinic without an appointment.",
+    "ctaDescription": "Clínica Hispana Cruz can help today: call or visit Airline Dr, Houston, no appointment.",
     "callNow": "Call now:"
   },
   "promotions": {
     "eyebrow": "Promotions",
     "title": "Health Promotions & Packages",
-    "subtitle": "Take advantage of our affordable medical packages in Houston, TX. 100% Spanish-speaking care, walk-ins welcome, and no insurance required.",
+    "subtitle": "Medical packages from Clínica Hispana Cruz at affordable prices. On Airline Dr, Houston: care in Spanish, no appointment or insurance.",
     "viewAll": "View all promotions",
     "viewPromotion": "View promotion",
     "viewDetail": "View details",
@@ -265,18 +265,18 @@
     "reviewsSuffix": "+ reviews on Google",
     "pageEyebrow": "Promotions",
     "pageTitle": "Promotions at Our Hispanic Clinic in Houston",
-    "pageSubtitle": "Affordable medical packages. 100% Spanish-speaking care, walk-ins welcome, and no insurance required.",
+    "pageSubtitle": "Well-priced packages at Clínica Hispana Cruz: in Spanish, walk-ins welcome, no insurance.",
     "faqTitle": "Frequently asked questions about promotions",
     "faq": {
       "q1": "How long are the promotions available?",
-      "a1": "Our promotions are for a limited time and prices may change. We recommend calling or writing to us to confirm availability and schedule your appointment.",
+      "a1": "Limited-time promotions at Clínica Hispana Cruz. Confirm the price by phone before visiting Airline Dr, Houston.",
       "q2": "Do I need an appointment or medical insurance?",
-      "a2": "You do not need medical insurance. We welcome walk-ins and you can also schedule in advance. We offer affordable self-pay prices.",
+      "a2": "No insurance at Clínica Hispana Cruz: self-pay. Walk in on Airline Dr, Houston, or schedule if you prefer.",
       "q3": "How do I book a promotion?",
-      "a3": "You can call us, use the Get directions button to visit us, or fill out the contact form and our team will reach out to coordinate your appointment."
+      "a3": "Call Clínica Hispana Cruz, tap Get directions to Airline Dr, Houston, or send the form; we call you."
     },
     "formTitle": "Interested in a promotion? Write to us",
-    "formSubtitle": "Leave us your details and we'll contact you to schedule your appointment.",
+    "formSubtitle": "Leave your details and Clínica Hispana Cruz will call to schedule.",
     "metaTitle": "Medical Promotions & Packages in Houston TX",
     "metaDescription": "Affordable medical promotions and packages at Clínica Hispana Cruz, Houston TX. Checkups for men and women, hormone profile, intimate health, DOT exam, and more. 100% Spanish-speaking care, walk-ins welcome."
   },

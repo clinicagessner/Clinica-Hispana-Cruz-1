@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-28).
 <!-- /tandas:auto -->
 
-## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/en/services/vacunas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz.com/services/suturas-heridas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanacruz.com/services/drenaje-abscesos  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanacruz.com/services/examen-heces  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanacruz.com/services/examenes-sangre  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/en/services/vacunas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/services/suturas-heridas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/drenaje-abscesos  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/examen-heces  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/examenes-sangre  — cambiada 2026-12-26
 
 ## Tanda 133 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
 

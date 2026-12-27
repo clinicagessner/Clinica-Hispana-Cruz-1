@@ -6,43 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-26; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 99 de 108 URLs del sitemap indexadas · 9 sin indexar (5 rastreada sin indexar · 2 descubierta sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-27; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 99 de 108 URLs del sitemap indexadas · 9 sin indexar (5 rastreada sin indexar · 2 descubierta sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 45 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 47 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-28).
 <!-- /tandas:auto -->
 
-## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
-
-- [x] https://www.clinicahispanacruz.com/en/services/vacunas  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz.com/services/suturas-heridas  — cambiada 2026-12-24
-- [x] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-12-26
-- [x] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-26
-- [x] https://www.clinicahispanacruz.com/services/drenaje-abscesos  — cambiada 2026-12-26
-- [x] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-12-26
-- [x] https://www.clinicahispanacruz.com/services/examen-heces  — cambiada 2026-12-26
-- [x] https://www.clinicahispanacruz.com/services/examenes-sangre  — cambiada 2026-12-26
-
-## Tanda 133 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
+## Tanda 133 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 27/12/2026
 
 - [ ] https://www.clinicahispanacruz.com/services/prueba-strep  — cambiada 2026-12-26
-
-## Tanda 134 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
-
 - [ ] https://www.clinicahispanacruz.com/services  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz.com/services/sueros-vitaminados  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz.com/services/extraccion-implantes  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz.com/services/examenes-inmigracion  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacruz.com/services/unas-encarnadas  — cambiada 2026-12-25
-
-## Tanda 141
-
+- [ ] https://www.clinicahispanacruz.com  — cambiada 2026-12-27 · rastreada 2026-12-19 · indexada · pedida 2026-12-25 · 4686 impr.
 - [ ] https://www.clinicahispanacruz.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-19 · 104 impr.
 - [ ] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-12-06 · 77 impr.
+
+## Tanda 135
+
 - [ ] https://www.clinicahispanacruz.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-22 · indexada · 77 impr.
 - [ ] https://www.clinicahispanacruz.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · pedida 2026-10-25 · 75 impr.
 - [ ] https://www.clinicahispanacruz.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · pedida 2026-12-06 · 65 impr.
@@ -50,10 +35,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · 58 impr.
 - [ ] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-12-04 · 46 impr.
 - [ ] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-04 · 41 impr.
+
+## Tanda 136
+
 - [ ] https://www.clinicahispanacruz.com/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-12-14 · indexada · pedida 2026-11-28 · 35 impr.
-
-## Tanda 142
-
 - [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-12-11 · 28 impr.
 - [ ] https://www.clinicahispanacruz.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-07 · indexada · pedida 2026-12-06 · 27 impr.
 - [ ] https://www.clinicahispanacruz.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-12-10 · indexada · 20 impr.
@@ -62,11 +47,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-11-26 · indexada · pedida 2026-11-28 · 3 impr.
 - [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-03 · rastreada sin indexar · pedida 2026-12-09 · 1 impr.
 - [ ] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-27 · rastreada 2026-12-15 · indexada · pedida 2026-12-25 · 927 impr.
+
+## Tanda 137
+
 - [ ] https://www.clinicahispanacruz.com/en/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-19 · 141 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-29 · indexada · pedida 2026-12-09 · 134 impr.
-
-## Tanda 143
-
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-11 · 125 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-27 · indexada · pedida 2026-12-06 · 41 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-24 · 37 impr.
@@ -75,11 +61,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · 12 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-10-03 · indexada · pedida 2026-12-11 · 11 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-04 · 6 impr.
+
+## Tanda 138
+
 - [ ] https://www.clinicahispanacruz.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-11-28 · 5 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · pedida 2026-12-06 · 5 impr.
-
-## Tanda 144
-
 - [ ] https://www.clinicahispanacruz.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-10-26 · 3 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-11-28 · 2 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-04 · 2 impr.
@@ -88,11 +74,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacruz.com/en/blog  — cambiada 2026-10-08 · rastreada 2026-10-02 · indexada · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-07-11 · rastreada sin indexar · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-07-11 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
+
+## Tanda 139
+
 - [ ] https://www.clinicahispanacruz.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-07-11 · rastreada sin indexar · pedida 2026-12-09 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-09-27 · indexada · pedida 2026-12-04 · 0 impr.
-
-## Tanda 145
-
 - [ ] https://www.clinicahispanacruz.com/en/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-11-16 · indexada · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-09-20 · indexada · 0 impr.
 - [ ] https://www.clinicahispanacruz.com/en/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · pedida 2026-12-06 · 0 impr.
@@ -426,3 +412,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.clinicahispanacruz.com/services/examen-heces  — cambiada 2026-12-24
 - [x] https://www.clinicahispanacruz.com/services/prueba-strep  — cambiada 2026-12-24
 - [x] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-12-24
+
+## Tanda 130 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
+
+- [x] https://www.clinicahispanacruz.com/en/services/vacunas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/services/suturas-heridas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacruz.com/en/services/curacion-heridas  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/promociones  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/drenaje-abscesos  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/electrocardiograma  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/examen-heces  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services/examenes-sangre  — cambiada 2026-12-26

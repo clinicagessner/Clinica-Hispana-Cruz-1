@@ -4,6 +4,26 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Letra provisional mientras cargan Montserrat y Source Sans 3 (src/fonts). Arial con las
+   medidas que ponía next/font/google, para que el texto no salte al llegar la fuente. */
+@font-face {
+  font-family: "Montserrat Fallback";
+  src: local("Arial");
+  ascent-override: 85.79%;
+  descent-override: 22.25%;
+  line-gap-override: 0%;
+  size-adjust: 112.83%;
+}
+
+@font-face {
+  font-family: "Source Sans Fallback";
+  src: local("Arial");
+  ascent-override: 109.21%;
+  descent-override: 42.66%;
+  line-gap-override: 0%;
+  size-adjust: 93.76%;
+}
+
 :root {
   /* ROJO - Color Principal (del logo) */
   --red-dark: #B91C1C;

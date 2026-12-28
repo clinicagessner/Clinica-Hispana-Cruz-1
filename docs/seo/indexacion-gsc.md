@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-28).
 <!-- /tandas:auto -->
 
-## Tanda 133 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 27/12/2026
+## Tanda 133 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/services/prueba-strep  — cambiada 2026-12-26
-- [ ] https://www.clinicahispanacruz.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz.com/services/extraccion-implantes  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz.com/services/examenes-inmigracion  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz.com/services/unas-encarnadas  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacruz.com  — cambiada 2026-12-27 · rastreada 2026-12-19 · indexada · pedida 2026-12-25 · 4686 impr.
-- [ ] https://www.clinicahispanacruz.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-19 · 104 impr.
-- [ ] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-12-06 · 77 impr.
+- [x] https://www.clinicahispanacruz.com/services/prueba-strep  — cambiada 2026-12-26
+- [x] https://www.clinicahispanacruz.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz.com/services/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz.com/services/examenes-inmigracion  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz.com/services/unas-encarnadas  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacruz.com  — cambiada 2026-12-27 · rastreada 2026-12-19 · indexada · pedida 2026-12-25 · 4686 impr.
+- [x] https://www.clinicahispanacruz.com/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-17 · indexada · pedida 2026-11-19 · 104 impr.
+- [x] https://www.clinicahispanacruz.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-11 · indexada · pedida 2026-12-06 · 77 impr.
 
 ## Tanda 135
 

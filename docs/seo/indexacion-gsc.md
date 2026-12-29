@@ -12,22 +12,26 @@ Propiedad: `https://www.clinicahispanacruz.com/`, cuenta **clinic7640@gmail.com*
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 134  📨 ENVIADA 28/12/2026
+## Tanda 134  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/blog/resaca-o-intoxicacion-alcohol-ano-nuevo-medicinas  — post nuevo 2026-12-28 (blog semanal)
-- [ ] https://www.clinicahispanacruz.com/en/blog/resaca-o-intoxicacion-alcohol-ano-nuevo-medicinas  — post nuevo 2026-12-28 (blog semanal)
-- [ ] https://www.clinicahispanacruz.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-22 · indexada · 168 impr.
-- [ ] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-04 · 151 impr.
-- [ ] https://www.clinicahispanacruz.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · 93 impr.
-- [ ] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-12-04 · 65 impr.
-- [ ] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-11 · 50 impr.
-- [ ] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-03 · 40 impr.
-- [ ] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-03 · rastreada sin indexar · pedida 2026-12-09 · 33 impr.
-- [ ] https://www.clinicahispanacruz.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-11-28 · 22 impr.
+- [x] https://www.clinicahispanacruz.com/blog/resaca-o-intoxicacion-alcohol-ano-nuevo-medicinas  — post nuevo 2026-12-28 (blog semanal)
+- [x] https://www.clinicahispanacruz.com/en/blog/resaca-o-intoxicacion-alcohol-ano-nuevo-medicinas  — post nuevo 2026-12-28 (blog semanal)
+- [x] https://www.clinicahispanacruz.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-22 · indexada · 168 impr.
+- [x] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-04 · 151 impr.
+- [x] https://www.clinicahispanacruz.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · 93 impr.
+- [x] https://www.clinicahispanacruz.com/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-12-21 · indexada · pedida 2026-12-04 · 65 impr.
+- [x] https://www.clinicahispanacruz.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-12-11 · 50 impr.
+- [x] https://www.clinicahispanacruz.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-12-03 · 40 impr.
+- [x] https://www.clinicahispanacruz.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-03 · rastreada sin indexar · pedida 2026-12-09 · 33 impr.
+- [x] https://www.clinicahispanacruz.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-11-28 · 22 impr.
 ## Tanda 139 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)
 
 - [ ] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-12-28
+
+## Tanda 140 — cambios del 2026-12-29 (devueltas por error de GSC el 28/12)
+
+- [ ] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-12-29
 
 ## Tanda 138
 

@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 139 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)  📨 ENVIADA 30/12/2026
+## Tanda 139 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-12-28
-- [ ] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-12-29
-- [ ] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-28 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 5219 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-19 · 186 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-29 · indexada · pedida 2026-12-09 · 174 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-11 · 154 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-10-03 · indexada · pedida 2026-12-11 · 67 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-27 · indexada · pedida 2026-12-06 · 57 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-24 · 52 impr.
+- [x] https://www.clinicahispanacruz.com/services/condiciones-cronicas  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz.com/services/examen-fisico-escolar  — cambiada 2026-12-28
+- [x] https://www.clinicahispanacruz.com/services/infecciones-urinarias  — cambiada 2026-12-29
+- [x] https://www.clinicahispanacruz.com/en  — cambiada 2026-12-28 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 5219 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/ginecologia  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-19 · 186 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-29 · indexada · pedida 2026-12-09 · 174 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-11 · 154 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-10-03 · indexada · pedida 2026-12-11 · 67 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-27 · indexada · pedida 2026-12-06 · 57 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-11-24 · 52 impr.
 
 ## Tanda 140
 

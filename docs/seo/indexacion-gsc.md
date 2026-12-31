@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-11).
 <!-- /tandas:auto -->
 
-## Tanda 140  📨 ENVIADA 31/12/2026
+## Tanda 140  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispanacruz.com  — cambiada 2026-12-30 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 18413 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-04 · 33 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-10-26 · 33 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · 30 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-04 · 23 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-11-20 · indexada · pedida 2026-11-28 · 20 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-10-26 · 13 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-11-28 · 11 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · pedida 2026-12-06 · 11 impr.
-- [ ] https://www.clinicahispanacruz.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · 11 impr.
+- [x] https://www.clinicahispanacruz.com  — cambiada 2026-12-30 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 18413 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-12-04 · 33 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-24 · indexada · pedida 2026-10-26 · 33 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-09-14 · indexada · 30 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-09-21 · indexada · pedida 2026-12-04 · 23 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-11-20 · indexada · pedida 2026-11-28 · 20 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-10-26 · 13 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/alergias  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-11-28 · 11 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-19 · indexada · pedida 2026-12-06 · 11 impr.
+- [x] https://www.clinicahispanacruz.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · 11 impr.
 
 ## Tanda 143
 
